@@ -1,9 +1,10 @@
 ---
 layout: post
-title: Reverse Engineering PoisonX Driver
+title: "Reverse Engineering PoisonX Driver"
 subtitle: There's lots to learn!
-tags: ["Offensive", "Windows Security", "Driver Security"]
+date: 2026-10-11
 comments: true
+tags: ["Offensive", "Windows Security", "Driver Security"]
 author: "Sami Ezzayri"
 ---
 
