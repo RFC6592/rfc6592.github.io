@@ -3,21 +3,15 @@ layout: page
 title: About me
 ---
 
-![Alt text](https://rfc6592.github.io/assets/img/blog_banner.png)
-# Sami Ezzayri
-
-I’m a cybersecurity professional focused on **penetration testing, web application security, vulnerability research, threat hunting, and security monitoring**.
-
-I publish technical research, security write-ups, penetration testing findings, and personal projects on this blog under the alias **im0s / RFC6592**.
+I am a Cybersecurity Consultant focused on penetration testing, covering web applications, Active Directory, mobile platforms, and cloud environments. My work also includes EDR/AV evasion research and reverse engineering. I publish technical write-ups under the alias im0s / RFC6592.
 
 My areas of interest include:
-
 * Web Application Penetration Testing
-* Vulnerability research and exploitation
+* Vulnerability Research & Exploit Development
+* Malware Development (MalDev) Research
+* Reverse Engineering
 * Red Teaming & Attack Simulation
-* Threat Hunting & Detection Engineering
 * Digital Forensics & Incident Investigation
-* CTFs and security research
 
 ## Find me online
 
